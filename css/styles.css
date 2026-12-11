@@ -18,6 +18,10 @@ a:hover { color: #193b5d; }
   justify-content: space-between;
   gap: 20px;
 }
+#cosmocaixa{
+  width: 100%;
+  height: 100%;
+}
 .brand { color: #26394b; text-decoration: none; font-size: 18px; font-weight: bold; }
 .main-nav { display: flex; gap: 24px; }
 .main-nav a { color: #333; text-decoration: none; font-size: 15px; }
